@@ -3,6 +3,7 @@ services:
     name: gd-proxy
     runtime: node
     plan: free
+    region: virginia
     buildCommand: "true"
     startCommand: node server.js
     healthCheckPath: /health
